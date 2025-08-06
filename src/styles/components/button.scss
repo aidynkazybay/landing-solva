@@ -1,0 +1,29 @@
+.button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 12px 35px;
+  transition: $trans-default;
+  
+  &:hover {
+    background-color: $c-button-hover-bg;
+    border-color: $c-button-hover-border;
+    color: $c-button-hover-text;
+  }
+  
+  &--primary {
+    background-color: $c-button-primary-bg;
+    border-color: $c-button-primary-border;
+    color: $c-button-primary-text;
+  }
+  
+  &--secondary {
+    background-color: $c-button-secondary-bg;
+    border-color: $c-button-secondary-border;
+    color: $c-button-secondary-text;
+  }
+  
+  &--outlined {
+    border-color: $c-button-outlined-border;
+    color: $c-button-outlined-text;
+  }
+}

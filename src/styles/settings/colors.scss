@@ -1,0 +1,127 @@
+// Static
+$c-white: #FFFFFF;
+$c-black: #000000;
+$c-very-dark-grey: #222222;
+$c-grey-blue: #AAAEBE;
+$c-dark-grey: #404040;
+$c-light-grey: #F5F5F5;
+$c-off-white: #F8FAFF;
+$c-dark-blue: #233572;
+$c-lavender-blue: #7C8FD2;
+$c-slate-blue: #7A84A6;
+$c-pastel-blue: #A1B6FF;
+$c-light-blue: #E9EFFF;
+$c-very-light-blue: #F0F4FF;
+$c-periwinkle: #BDCAED;
+$c-periwinkle-blue: #95A8FF;
+$c-light-periwinkle: #89A4FF;
+$c-bright-pink: #F51047;
+$c-crimson: #D00939;
+$c-light-pink: #FA95AE;
+$c-pink: #F489A3;
+$c-purple: #9665FF;
+$c-medium-purple: #8345C8;
+$c-violet: #7A4DD3;
+
+$c-primary: $c-bright-pink;
+
+// Page
+$c-bg: $c-light-grey;
+$c-text: $c-dark-blue;
+
+// Gradients
+$g-primary: linear-gradient(to bottom right, $c-primary, $c-crimson);
+$g-secondary: linear-gradient(to bottom, $c-purple, $c-pink);
+$g-text: linear-gradient(to right, $c-bright-pink, $c-violet);
+
+// Button
+$c-button-primary-bg: $c-primary;
+$c-button-primary-border: $c-primary;
+$c-button-primary-text: $c-white;
+$c-button-secondary-bg: $c-periwinkle-blue;
+$c-button-secondary-border: $c-periwinkle-blue;
+$c-button-secondary-text: $c-white;
+$c-button-outlined-text: $c-very-dark-grey;
+$c-button-outlined-border: $c-dark-blue;
+$c-button-hover-bg: $c-light-pink;
+$c-button-hover-border: $c-light-pink;
+$c-button-hover-text: $c-white;
+
+// Range slider
+$c-range-track: $c-primary;
+$c-range-thumb: $c-white;
+$c-range-thumb-shadow: rgba($c-black, 0.18);
+$c-range-title: $c-dark-grey;
+$c-range-label: $c-grey-blue;
+
+// Contact info
+$c-contact-info-hours: rgba($c-dark-blue, 0.68);
+$c-contact-info-hours-mobile: $c-slate-blue;
+
+// Divider
+$c-divider: rgba($c-pastel-blue, 0.6);
+
+// Language Switcher
+$c-language-switcher-border: $c-primary;
+$c-language-switcher-color: $c-primary;
+$c-language-switcher-hover-bg: $c-primary;
+$c-language-switcher-hover-color: $c-white;
+
+// Header
+$c-header-bg: $c-white;
+$c-header-actions-button-border: $c-dark-blue;
+$c-header-actions-text: $c-black;
+
+// Burger
+$c-burger: $c-dark-blue;
+
+// Nav
+$c-nav-item-arrow: rgba($c-dark-blue, 0.5);
+$c-nav-submenu-bg: $c-white;
+$c-nav-submenu-shadow: rgba($c-black, 0.18);
+$c-nav-submenu-column-title: rgba($c-dark-blue, 0.4);
+$c-nav-quick-links-bg: rgba($c-very-light-blue, 0.5);
+$c-nav-item-gradient-text: $g-secondary;
+
+// Menu
+$c-menu-bg: $c-off-white;
+$c-menu-contact-info-hours: rgba($c-dark-blue, 0.5);
+
+// Footer
+$c-footer-bg: $c-white;
+$c-footer-nav-text: rgba($c-dark-blue, 0.5);
+$c-footer-copyright: $c-slate-blue;
+
+// Hero
+$c-hero-banner-title: $c-white;
+$c-hero-banner-bg: $g-primary;
+$c-hero-banner-text: $c-white;
+$c-hero-button-bg: $c-white;
+$c-hero-button-text: $c-bright-pink;
+$c-hero-banner-link: $c-white;
+$c-hero-banner-link-hover: rgba($c-white, 0.5);
+$c-hero-quick-links-bg: $c-white;
+
+// Products
+$c-product-card-text: $c-white;
+$c-product-card-button-bg: rgba($c-white, 0.9);
+
+// Calculator
+$c-calculator-bg: $c-light-blue;
+$c-calculator-result-bg: $c-white;
+$c-calculator-result-shadow: rgba($c-lavender-blue, 0.23);
+$c-calculator-result-title: $c-dark-grey;
+$c-calculator-disclaimer: $c-grey-blue;
+
+// App Banner
+$c-app-banner-border: $c-periwinkle;
+
+// Awards
+$c-award-card-bg: $c-light-blue;
+$c-award-title-arrow: $c-dark-blue;
+
+// Payment Banner
+$c-payment-banner-bg: $c-periwinkle-blue;
+$c-payment-banner-text: $c-white;
+$c-payment-banner-button-border: $c-white;
+$c-payment-banner-button-text: $c-white;

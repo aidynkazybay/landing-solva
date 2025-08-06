@@ -1,0 +1,33 @@
+.app-download {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    gap: 6px;
+  }
+}
+
+.app-download-item {
+  width: 100%;
+  max-width: 150px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 95px;
+    
+    &:first-child {
+      order: 1;
+    }
+  }
+}
+
+.app-download-link {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.app-download-img {
+  width: 100%;
+  height: 100%;
+}

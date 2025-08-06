@@ -1,0 +1,89 @@
+.payment-banner-inner {
+  display: flex;
+  gap: 48px;
+  background-color: $c-payment-banner-bg;
+  border-radius: 20px;
+  padding: 50px 90px 0;
+  overflow: hidden;
+
+  @media screen and (max-width: $screen-sm-max) {
+    padding: 50px 50px 0;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+    gap: 0;
+    padding: 40px 10px 0;
+  }
+}
+
+.payment-banner-content {
+  flex: 1;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 0 20px;
+  }
+}
+
+.payment-banner-title {
+  color: $c-payment-banner-text;
+  font-size: 40px;
+  line-height: 1.2;
+  text-align: center;
+
+  @media screen and (max-width: $screen-md-max) {
+    font-size: 32px;
+  }
+
+  @media screen and (max-width: $screen-sm-max) {
+    font-size: 28px;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 25px;
+  }
+}
+
+.payment-banner-img {
+  width: 100%;
+  max-width: 490px;
+  background-image: url("../../assets/images/banners/payment_banner.png");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+
+  @media screen and (max-width: $screen-sm-max) {
+    max-width: 390px;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 100%;
+    min-height: 250px;
+    background-image: url("../../assets/images/banners/payment_banner_mobile.png");
+  }
+}
+
+.payment-banner-btn {
+  display: block;
+  border: 2px solid $c-payment-banner-button-border;
+  color: $c-payment-banner-text;
+  font-size: 25px;
+  font-weight: 700;
+  padding: 16px 70px;
+  margin: 48px auto 60px;
+
+  @media screen and (max-width: $screen-sm-max) {
+    margin: 30px auto 40px;
+    padding: 16px 60px;
+    font-size: 20px;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    border-width: 1px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.125;
+    padding: 12px 28px;
+    margin: 25px auto 48px;
+  }
+}

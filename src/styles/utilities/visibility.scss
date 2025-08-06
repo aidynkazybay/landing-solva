@@ -1,0 +1,15 @@
+.visible-mobile {
+  display: none;
+
+  @media (max-width: $screen-xs-max) {
+    display: initial !important;
+  }
+}
+
+.hidden-mobile {
+  display: initial;
+
+  @media (max-width: $screen-xs-max) {
+    display: none !important;
+  }
+}

@@ -1,0 +1,99 @@
+.header {
+  position: sticky;
+  top: 0;
+  background-color: $c-header-bg;
+  z-index: 10;
+}
+
+.header-inner {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 18px 0;
+
+  @media screen and (max-width: $screen-sm-max) {
+    gap: 15px;
+    padding: 15px 0;
+  }
+}
+
+.header-logo {
+  width: 100%;
+  height: 100%;
+  max-width: 120px;
+  max-height: 55px;
+  display: flex;
+  margin: -20px 0 0;
+
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 100px;
+    max-height: 45px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    margin: 0;
+    transform: translateX(-50%);
+  }
+}
+
+.header-logo-icon {
+  width: 100%;
+  height: 100%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  align-self: center;
+  gap: 25px;
+
+  @media screen and (max-width: $screen-sm-max) {
+    gap: 10px;
+  }
+}
+
+.header-actions-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.18;
+  white-space: nowrap;
+
+  @media screen and (max-width: $screen-xs-max) {
+    display: none;
+  }
+}
+
+.header-actions-link-icon {
+  width: 100%;
+  min-width: 15px;
+  aspect-ratio: 1;
+}
+
+.header-actions-language-switcher {
+  @media screen and (max-width: $screen-xs-max) {
+    display: none;
+  }
+}
+
+.header-actions-button {
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 6px 20px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    background-color: transparent;
+    border: 1px solid $c-header-actions-button-border;
+    color: $c-header-actions-text;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.25;
+    padding: 4px 9px;
+    text-transform: lowercase;
+  }
+}

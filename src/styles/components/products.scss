@@ -1,0 +1,87 @@
+$products: (
+  1: (
+    bg: $c-periwinkle-blue,
+    btn-color: $c-dark-blue,
+    img: url("../../assets/images/products/product_1.png"),
+    imgMobile: url("../../assets/images/products/product_1_mobile.png"),
+  ),
+  2: (
+    bg: $c-light-pink,
+    btn-color: $c-bright-pink,
+    img: url("../../assets/images/products/product_2.png"),
+    imgMobile: url("../../assets/images/products/product_2_mobile.png"),
+  ),
+  3: (
+    bg: $c-periwinkle-blue,
+    btn-color: $c-dark-blue,
+    img: url("../../assets/images/products/product_3.png"),
+    imgMobile: url("../../assets/images/products/product_3_mobile.png"),
+  ),
+  4: (
+    bg: $g-secondary,
+    btn-color: $c-medium-purple,
+    img: url("../../assets/images/products/product_4.png"),
+    imgMobile: url("../../assets/images/products/product_4_mobile.png"),
+  ),
+);
+
+.products-title {
+  margin: 0 0 40px;
+  text-align: center;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin: 0 0 25px;
+  }
+}
+
+.products-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    gap: 15px;
+  }
+}
+
+.products-item {
+  flex: 1 1 calc(50% - 15px);
+
+  &:nth-child(odd) .product-card-text {
+    max-width: 430px;
+  }
+
+  &:nth-child(even) .product-card-text {
+    max-width: 482px;
+  }
+
+  @each $i, $styles in $products {
+    &:nth-child(#{$i}) {
+      .product-card {
+        background: map-get($styles, bg);
+      }
+
+      .product-card-btn {
+        color: map-get($styles, btn-color);
+      }
+
+      .product-card-img {
+        background-image: map-get($styles, img);
+
+        @media screen and (max-width: $screen-xs-max) {
+          background-image: map-get($styles, imgMobile);
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    flex: 1 1 100%;
+    max-height: 285px;
+
+    &:nth-child(2),
+    &:last-child {
+      order: 1;
+    }
+  }
+}

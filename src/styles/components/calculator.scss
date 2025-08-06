@@ -1,0 +1,109 @@
+.calculator {
+  background-color: $c-calculator-bg;
+  border-radius: 20px;
+  padding: 70px 110px;
+  
+  @media screen and (max-width: $screen-md-max) {
+    padding: 50px 60px;
+  }
+  
+  @media screen and (max-width: $screen-sm-max) {
+    padding: 50px 30px;
+  }
+  
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 30px 15px;
+  }
+}
+
+.calculator-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    flex-direction: column;
+    gap: 36px;
+  }
+}
+
+.calculator-sliders {
+  width: 100%;
+  max-width: 540px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 100%;
+  }
+}
+
+.calculator-slider {
+  &:first-child {
+    margin: 0 0 50px;
+  }
+  
+  @media screen and (max-width: $screen-xs-max) {
+    &:first-child {
+      margin: 0 0 30px;
+    }
+  }
+}
+
+.calculator-result {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: $c-calculator-result-bg;
+  border-radius: 15px;
+  box-shadow: 0 7px 9px $c-calculator-result-shadow;
+  padding: 50px 20px;
+  
+  @media screen and (max-width: $screen-sm-max) {
+    max-width: 260px;
+  }
+  
+  @media screen and (max-width: $screen-xs-max) {
+    max-width: 100%;
+    padding: 30px;
+  }
+}
+
+.calculator-result-title {
+  color: $c-calculator-result-title;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.calculator-result-value {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 15px 0 30px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 40px;
+  }
+}
+
+.calculator-result-button {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 15px 30px;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    border-radius: 6px;
+    font-size: 15px;
+    padding: 12px 25px;
+  }
+}
+
+.calculator-disclaimer {
+  color: $c-calculator-disclaimer;
+  font-size: 13px;
+  margin: 50px 0 0;
+  
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 10px;
+    margin: 30px 0 0;
+  }
+}

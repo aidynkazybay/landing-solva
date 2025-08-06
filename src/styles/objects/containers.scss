@@ -1,0 +1,6 @@
+.container {
+  width: 100%;
+  max-width: $s-container-width + ($s-container-padding-x * 2);
+  margin: 0 auto;
+  padding: 0 $s-container-padding-x;
+}

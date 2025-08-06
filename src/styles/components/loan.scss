@@ -1,0 +1,46 @@
+.loan {
+  padding: 40px 0;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 30px 0;
+  }
+}
+
+.loan-title {
+  @media screen and (max-width: $screen-xs-max) {
+    font-weight: 700;
+  }
+}
+
+.loan-tabs {
+  margin: 25px 0 40px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin: 30px 0;
+  }
+
+  .bp5-tab-indicator-wrapper {
+    display: none;
+  }
+
+  .bp5-tab-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+.loan-tab-button {
+  &:hover {
+    background-color: $c-button-secondary-bg;
+    border-color: $c-button-secondary-border;
+    color: $c-button-secondary-text;
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    font-size: 15px;
+    line-height: 1.12;
+    padding: 10px 30px;
+  }
+}

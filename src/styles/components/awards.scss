@@ -1,0 +1,61 @@
+.awards-title {
+  position: relative;
+  text-align: center;
+
+  &::after {
+    cursor: pointer;
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    border: solid $c-award-title-arrow;
+    border-width: 0 3px 3px 0;
+    padding: 10px;
+    margin: 0 15px 0;
+    transform: rotate(-45deg) translateY(-50%);
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    &::after {
+      border-width: 0 2px 2px 0;
+      padding: 7px;
+    }
+  }
+}
+
+.awards-list {
+  display: flex;
+  gap: 15px;
+  margin: 45px -15px 0;
+  padding: 0 15px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 15px;
+  scrollbar-width: none;
+
+  @media screen and (max-width: $screen-xs-max) {
+    margin: 30px -15px 0;
+  }
+}
+
+.awards-item {
+  max-height: 320px;
+
+  &:first-child {
+    .award-card-text {
+      max-width: 250px;
+    }
+  }
+
+  &:last-child {
+    .award-card-text {
+      max-width: 310px;
+    }
+  }
+
+  @media screen and (max-width: $screen-xs-max) {
+    &:nth-child(2) {
+      order: -1;
+    }
+  }
+}

@@ -1,0 +1,8 @@
+a {
+  color: $c-text;
+  transition: color $trans-default;
+  
+  &:hover {
+    color: $c-primary;
+  }
+}
